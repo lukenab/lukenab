@@ -1,21 +1,21 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=blur&amp;height=280&amp;color=0%3A43CEA2%2C100%3A185A9D&amp;text=Hi%2C%20I%27m%20Luke%20Nab&amp;desc=Product-minded%20Software%20Engineer%20%7C%20Aspiring%20Technical%20PM&amp;fontAlign=50&amp;fontSize=54&amp;descSize=18&amp;descAlignY=55&amp;fontAlignY=40&amp;fontColor=FFF4E6&amp;animation=fadeIn"
+    srcset="https://capsule-render.vercel.app/api?type=blur&amp;height=280&amp;color=0%3A43CEA2%2C100%3A185A9D&amp;text=Hi%2C%20I%27m%20Luke%20Nab&amp;desc=Full-Stack%20Developer%20%7C%20React%20%26%20Node.js&amp;fontAlign=50&amp;fontSize=54&amp;descSize=18&amp;descAlignY=55&amp;fontAlignY=40&amp;fontColor=FFF4E6&amp;animation=fadeIn"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=blur&amp;height=280&amp;color=0%3A43CEA2%2C100%3A185A9D&amp;text=Hi%2C%20I%27m%20Luke%20Nab&amp;desc=Product-minded%20Software%20Engineer%20%7C%20Aspiring%20Technical%20PM&amp;fontAlign=50&amp;fontSize=54&amp;descSize=18&amp;descAlignY=55&amp;fontAlignY=40&amp;fontColor=16324F&amp;animation=fadeIn"
+    srcset="https://capsule-render.vercel.app/api?type=blur&amp;height=280&amp;color=0%3A43CEA2%2C100%3A185A9D&amp;text=Hi%2C%20I%27m%20Luke%20Nab&amp;desc=Full-Stack%20Developer%20%7C%20React%20%26%20Node.js&amp;fontAlign=50&amp;fontSize=54&amp;descSize=18&amp;descAlignY=55&amp;fontAlignY=40&amp;fontColor=16324F&amp;animation=fadeIn"
   />
   <img
-    src="https://capsule-render.vercel.app/api?type=blur&amp;height=280&amp;color=0%3A43CEA2%2C100%3A185A9D&amp;text=Hi%2C%20I%27m%20Luke%20Nab&amp;desc=Product-minded%20Software%20Engineer%20%7C%20Aspiring%20Technical%20PM&amp;fontAlign=50&amp;fontSize=54&amp;descSize=18&amp;descAlignY=55&amp;fontAlignY=40&amp;fontColor=16324F&amp;animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=blur&amp;height=280&amp;color=0%3A43CEA2%2C100%3A185A9D&amp;text=Hi%2C%20I%27m%20Luke%20Nab&amp;desc=Full-Stack%20Developer%20%7C%20React%20%26%20Node.js&amp;fontAlign=50&amp;fontSize=54&amp;descSize=18&amp;descAlignY=55&amp;fontAlignY=40&amp;fontColor=16324F&amp;animation=fadeIn"
     alt="Luke Nab profile banner"
   />
 </picture>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1200&color=F26B38&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;Building+Products+from+Idea+to+Production;Java+%7C+Spring+Boot+%7C+React+%7C+TypeScript;Exploring+System+Design+%26+Product+Management"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1200&color=F26B38&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB;Building+Products+from+Idea+to+Production;React+%7C+Next.js+%7C+Node.js+%7C+Express+%7C+MongoDB;Exploring+System+Design+%26+Full-Stack+Architecture"
     alt="Typing introduction"
   />
 </p>
@@ -38,19 +38,20 @@
     alt="Software Engineering Student"
   />
   <img
-    src="https://img.shields.io/badge/Product--minded-Developer-F5A623?style=for-the-badge&labelColor=211F1E"
-    alt="Product-minded Developer"
+    src="https://img.shields.io/badge/Full--Stack-Developer-F5A623?style=for-the-badge&labelColor=211F1E"
+    alt="Full-Stack Developer"
   />
   <img
-    src="https://img.shields.io/badge/Aspiring-Technical_PM-59405C?style=for-the-badge&labelColor=211F1E"
-    alt="Aspiring Technical PM"
+    src="https://img.shields.io/badge/React_%26_Node.js-Focused-59405C?style=for-the-badge&labelColor=211F1E"
+    alt="React and Node.js focused"
   />
 </p>
 
 <p align="center">
   Software Engineering student at FPT University Can Tho.<br />
-  Building production-oriented applications and learning how to lead products
-  from discovery to deployment.
+  Full-Stack Developer focusing on React, Next.js, Node.js, Express and
+  MongoDB.<br />
+  Building production-oriented web applications from idea to deployment.
 </p>
 
 ---
@@ -101,17 +102,17 @@
 
 <p>
   <img
-    src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite&theme=dark"
-    alt="HTML, CSS, JavaScript, TypeScript, React and Vite"
+    src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&theme=dark"
+    alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS and Vite"
   />
 </p>
 
-### ⚙️ Backend & Cloud
+### ⚙️ Backend & DevOps
 
 <p>
   <img
-    src="https://skillicons.dev/icons?i=java,spring,nodejs,docker&theme=dark"
-    alt="Java, Spring Boot, Node.js and Docker"
+    src="https://skillicons.dev/icons?i=nodejs,docker&theme=dark"
+    alt="Node.js and Docker"
   />
 </p>
 
@@ -119,8 +120,8 @@
 
 <p>
   <img
-    src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark"
-    alt="PostgreSQL and MySQL"
+    src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark"
+    alt="MongoDB, PostgreSQL and MySQL"
   />
 </p>
 
